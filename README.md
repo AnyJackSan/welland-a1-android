@@ -1,6 +1,8 @@
-# 沃莱 A1 体脂记录
+# 沃莱 A1 体脂记录 轻量app
 
 适用于 Android 9 及以上。通过低功耗蓝牙连接蚂蚁阿福沃莱 `AFU-WL-TZ-A1`，在手机上测量、记录和查看体重与身体成分。
+
+[下载正式签名 APK](https://github.com/AnyJackSan/welland-a1-android/releases/latest)
 
 ## 功能
 
